@@ -1,112 +1,232 @@
-# 👋 Hi, I'm Arsalan Sher
+# <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Arsalan%20Sher&fontAlign=50&fontAlignY=40&fontSize=60&desc=MERN%20Stack%20Developer%20%7C%20Frontend%20Specialist&descAlignY=60"/>
 
-## 💻 MERN Stack Developer | Frontend Specialist | 🚀 Freelancer
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Full+Stack+MERN+Developer;React+%7C+Next.js+%7C+Node.js+Developer;Frontend+Specialist;Building+Modern+Web+Applications;Open+to+Freelance+and+Remote+Opportunities"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arsalan-sher-0bb9b32a8)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamarslansher@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Iamarslansher)
-
-📍 **Karachi, Pakistan** | 🎯 **1+ Years Experience** | 💡 **Self-Taught Developer**
-
-</div>
-
----
-
-## 👤 About Me
-
-Hi! 👋 I'm a passionate **MERN Stack Developer** with expertise in **Frontend development**. I'm a self-taught developer with **1+ years** of hands-on experience working as a **freelancer**. I love solving problems 💡, writing clean code 🎨, debugging complex issues 🐛, and learning cutting-edge technologies 📚.
-
-Currently focused on mastering full-stack development and eager to explore **Python 🐍** and other emerging technologies. Always excited about collaborating on interesting projects 🤝 and contributing to the developer community! 🚀
-
----
-
-## 💻 Technical Skills
-
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFA500?style=for-the-badge&logo=firebase&logoColor=white)
-
-### Tools & Others
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📊 Quick Stats
-
-| 📊 Metric | 📈 Count |
-|-----------|---------|
-| ⏰ Years Experience | 1+ |
-| 📁 Projects Completed | 15+ |
-| 🎯 Tech Skills | 12 |
-| 🌟 Passion Level | 💯 |
-
----
-
-## 🚀 Featured Projects (15+)
-
-💰 **Finance Tracker** | 🪙 **Crypto Coin Tracker** | 🍕 **Pizzeria App**  
-🎬 **Social Media App** | 🛍️ **E-Commerce Store** | 📝 **Blog Platform**  
-🎮 **Game App** | ✅ **Todo Manager** | 🌤️ **Weather App**  
-📊 **Dashboard Analytics** | 💬 **Chat Application** | 🏃 **Fitness Tracker**  
-📚 **Library Management** | 🎓 **Learning Platform** | 🌐 **Portfolio Website**
-
----
-
-## 💼 Professional Experience
-
-### 🎯 Freelance Developer
-- Building custom web applications for clients 🌐
-- Specializing in responsive frontend development with **React** ⚛️
-- Full-stack solutions using **MERN stack** 🔗
-- Taking on exciting projects and growing my skill set 📈
-
----
-
-## ❤️ What I'm Into
-
-🎯 **Coding & Development** | 🐛 **Debugging Issues** | 📚 **Learning New Tech**  
-🚀 **Scalable Applications** | 🤝 **Open Source** | 💡 **Problem Solving**
-
----
-
-## 📚 Currently Learning
-
-- 🐍 **Python** - Backend development & automation
-- 🤖 **Advanced JavaScript** - Async patterns & optimization
-- 🎨 **UI/UX Design** - Better user experiences
-
----
-
-## 🔗 Let's Connect & Build Something Amazing!
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Let%27s%20Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/arsalan-sher-0bb9b32a8)
-[![Email](https://img.shields.io/badge/Send%20Email-EA4335?style=for-the-badge&logo=gmail)](mailto:iamarslansher@gmail.com)
-[![GitHub](https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Iamarslansher)
+<a href="https://github.com/Iamarslansher">
+<img src="https://komarev.com/ghpvc/?username=Iamarslansher&label=Profile+Views&color=blueviolet&style=for-the-badge"/>
+</a>
 
 </div>
 
 ---
 
 <div align="center">
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="350"/>
+</div>
 
-### 💡 Let's build something amazing together!
+# 🚀 About Me
 
-**Made with ❤️ by Arsalan Sher**
+I'm **Arsalan Sher**, a passionate **MERN Stack Developer** with strong expertise in **Frontend Development**.
+
+I specialize in building modern, scalable, responsive, and high-performance web applications using modern JavaScript technologies.
+
+✨ Transforming ideas into digital experiences
+
+⚛️ Building responsive and interactive React applications
+
+🎨 Creating modern UI/UX experiences
+
+🚀 Developing full-stack MERN applications
+
+💡 Solving real-world problems with clean code
+
+🤝 Open to freelance projects, collaborations, internships, and full-time opportunities
+
+---
+
+# 💼 Professional Snapshot
+
+<div align="center">
+
+| 💻 Role              | 🚀 Experience | 🌍 Location       | 🎯 Status    |
+| -------------------- | ------------- | ----------------- | ------------ |
+| MERN Stack Developer | 2+ Years      | Karachi, Pakistan | Open To Work |
 
 </div>
+
+---
+
+# 🛠️ Tech Stack
+
+### 🎨 Frontend Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap" />
+</p>
+
+### ⚙️ Backend Development
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### 🗄️ Database & Authentication
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mongodb,firebase" />
+</p>
+
+### 🧰 Tools & Workflow
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman,vercel,netlify" />
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+## 🔧 Service Smart
+
+A modern service booking and management platform designed for seamless customer and provider interaction.
+
+🌐 Live Demo: https://service-smart.vercel.app/
+
+**Tech Stack:** React • Node.js • MongoDB • Tailwind CSS
+
+---
+
+## 🌟 Luma Social App
+
+A modern social networking platform featuring interactive user engagement and social connectivity.
+
+🌐 Live Demo: https://luma-social-app.vercel.app/
+
+**Tech Stack:** MERN Stack • Authentication • Responsive Design
+
+---
+
+## 🛒 Sasta Shopping App
+
+An e-commerce application focused on user-friendly shopping experiences and modern UI.
+
+🌐 Live Demo: https://sasta-app.vercel.app/
+
+**Tech Stack:** React • Firebase • Tailwind CSS
+
+---
+
+## 🍕 Pizzeria Website
+
+A visually engaging restaurant website with responsive design and modern user experience.
+
+🌐 Live Demo: https://pizzeria-navy.vercel.app/
+
+**Tech Stack:** React • Tailwind CSS • Responsive Design
+
+---
+
+## 🌐 Portfolio Website
+
+My personal portfolio showcasing projects, skills, experience, and development journey.
+
+🌐 Live Demo: https://arsalan-portfolio-pied.vercel.app/
+
+**Tech Stack:** Next.js • React • Tailwind CSS
+
+---
+
+# 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Iamarslansher&show_icons=true&theme=radical&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iamarslansher&layout=compact&theme=radical&hide_border=true"/>
+
+</div>
+
+---
+
+# 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Iamarslansher&theme=radical&hide_border=true"/>
+
+</div>
+
+---
+
+# 📊 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Iamarslansher&theme=react-dark&hide_border=true"/>
+
+</div>
+
+---
+
+# 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Iamarslansher&theme=radical&row=1&column=7&no-frame=true"/>
+
+</div>
+
+---
+
+# 🌱 Currently Learning
+
+* Advanced React Patterns
+* Next.js Ecosystem
+* Backend Architecture
+* System Design Fundamentals
+* Python
+* AI-Powered Applications
+
+---
+
+# 🎯 Open To Opportunities
+
+✅ Frontend Developer Roles
+
+✅ MERN Stack Developer Roles
+
+✅ Remote Opportunities
+
+✅ Freelance Projects
+
+✅ Internship Opportunities
+
+✅ Open Source Collaboration
+
+---
+
+# 📫 Get In Touch
+
+<div align="center">
+
+<a href="mailto:iamarslansher@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/arsalan-sher-0bb9b32a8/">
+<img src="https://img.shields.io/badge/LinkedIn-Arsalan_Sher-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Iamarslansher/">
+<img src="https://img.shields.io/badge/GitHub-Iamarslansher-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://arsalan-portfolio-pied.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit_Website-06B6D4?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## 💡 Building modern digital experiences, one project at a time.
+
+⭐ If you like my work, consider following my GitHub journey!
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=gradient"/>
